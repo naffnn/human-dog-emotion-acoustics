@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+work*/
+data/
+*.wav
+*.pkf
+*.npz
+*.pt
+*.log
+*.csv
+!results/*.csv
+.env
